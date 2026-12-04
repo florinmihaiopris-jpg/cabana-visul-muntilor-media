@@ -110,3 +110,4 @@ Rezumat pentru orice sesiune nouă. Actualizat: 11 nov 2026.
 - 2 dec (rutina de seară): story S4 „împrejurimi” pe Instagram (17916653385569654). Story-ul pe Facebook a rămas neaprobat.
 - 3–4 dec (rutina de joi, terminată pe 4 dec): story S5 „1.500 lei/noapte în săptămână” pe Instagram (18131483980928959); reel v6 B „liber 11–13 dec” pe pagina Facebook (205246946322089_1833565205441834); postare foto „în săptămână 1.500 lei/noapte” pe Instagram (18102590987659624); Google Business „11–13 dec liber” cu buton CALL (localPosts/9039706935748192311).
 - 2 dec: cerere Airbnb pentru 13–15 mar 2027, 13 adulți + copil de 1,5 ani (Imre). Răspuns redactat pentru utilizator (pătuț, check-in 16/check-out 11, dormitoare, jacuzzi iarna – de completat de el; avertizare scară fără balustradă).
+- 4 dec: utilizatorul: 27–30 dec e OCUPAT. Nu se mai publică (S6, reel v6 E, post_27_30_dec_now, post_libere_dec_4x5 care conține 27–30). Libere rămân: 11–13 dec și 18–20 dec.
