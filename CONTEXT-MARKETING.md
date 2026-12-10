@@ -140,3 +140,4 @@ Rezumat pentru orice sesiune nouă. Actualizat: 11 nov 2026.
 - Reclama IAN-FEB: reclamă nouă ZĂPADĂ REALĂ 120252729466940515 (video Meta 1678871687266313 = reel_zapada_10dec), OPRITĂ. La „Pornește” se activează DOAR aceasta (+ setul 120252728994060515, end +7 zile). Celelalte două (v6 A 120252729036340515, poze vechi 120252729262880515) rămân oprite.
 - Media permise de acum în rutină: și 2026-12/zapada-10dec/reel_zapada_10dec.mp4, story_zapada_10dec.mp4 și sursele (cel mai bun material – zăpadă reală, decembrie 2026).
 - 10 dec ~22:15 (utilizatorul: „Pornește”): reclama ZĂPADĂ REALĂ 120252729466940515 + set IAN-FEB 120252728994060515 PORNITE, 30 lei/zi, până pe 17 dec 23:59 (≈ 210 lei total). Campania 120252169315690515 era deja activă; restul seturilor rămân oprite. Mesajele de pe WhatsApp se numără manual (Meta nu le numără).
+- 10 dec: utilizatorul a șters din aplicație reel-ul IG 17956058238345363 (v6 A cu „4.500 lei” + date dec la final).
