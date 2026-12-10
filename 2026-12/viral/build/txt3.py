@@ -16,3 +16,5 @@ soft("c_hook.png",["A nins la Beliș."],1380,[76],[FS])
 soft("c_mid.png",["o cabană întreagă, doar pentru voi"],1420,[50],[FL])
 soft("c_dim.png",["dimineața, liniște"],1420,[54],[FL])
 soft("c_end.png",["Cabana Visul Munților","Beliș · până la 14 persoane","Scrie-ne pe WhatsApp"],1300,[70,46,46],[FS,FL,FL])
+FB="/usr/share/fonts/opentype/inter/Inter-Black.otf"
+soft("c_hook2.png",["Nu e Austria.","E Beliș, la 55 km de Cluj."],300,[110,56],[FB,FS])
