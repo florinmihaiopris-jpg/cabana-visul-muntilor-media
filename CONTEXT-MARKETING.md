@@ -151,3 +151,4 @@ Rezumat pentru orice sesiune nouă. Actualizat: 11 nov 2026.
 - 16 dec (utilizatorul: „Ok” la propunerea de oprire): setul IAN-FEB 120252728994060515 (reclama ZĂPADĂ REALĂ) OPRIT. Nu mai cheltuie. Nicio reclamă activă. Repornire doar cu acord explicit, nu înainte de ~5 ian, cu mesaj pe ocazii ian–feb.
 - 16 dec (rutina miercuri, tema: cabana – plasa și șemineul): IG foto post_plasa_4x5 18344071342274263; IG story S1_plasa 18664112251033289; FB foto semineu_craciun (seara la cabană, ian–feb) _1849045033893851; FB story S1_plasa 1742760930549943. Fără preț, fără date. Nicio reclamă activă.
 - 17 dec: proprietarul le-a scris celor 3 – îi interesează DOAR Revelionul, nu ian–feb. Nu sunt lead-uri pentru ian–feb. Recomandat: listă de așteptare pentru anulări de Revelion (doar 2026–2027), fără insistență.
+- 17 dec (rutina joi): GMB foișor sub zăpadă (foto_poteca_4x5, ian–feb, CALL) localPosts/7974271975735612936.
