@@ -153,3 +153,5 @@ Rezumat pentru orice sesiune nouă. Actualizat: 11 nov 2026.
 - 17 dec: proprietarul le-a scris celor 3 – îi interesează DOAR Revelionul, nu ian–feb. Nu sunt lead-uri pentru ian–feb. Recomandat: listă de așteptare pentru anulări de Revelion (doar 2026–2027), fără insistență.
 - 17 dec (rutina joi): GMB foișor sub zăpadă (foto_poteca_4x5, ian–feb, CALL) localPosts/7974271975735612936.
 - 17 dec (rutina joi, cont.): IG foto curte noaptea (ian–feb, aniversare/gașcă) 17948485248388258; IG story S4_imprejurimi (Pietrele Albe) 17936620278163009. FB sărit (restartări, era deja ~01:30) – rutina de 18 dec pune FB foto foisor/curte + story. Fără preț.
+- 18 dec: rutina NU a publicat nimic (cererea de aprobare pentru postarea FB a rămas fără răspuns, întreruptă).
+- 19 dec (rutina sâmbătă, terminată 20 dec din cauza restartărilor): FB foto foișor sub zăpadă (ian–feb, grătar) _1852766800188341 (19 dec seara); IG reel reclama_zapada.mp4 ca Valentine's în gașcă (12–14 feb liber, DM VALENTINE – postarea cu date din 5) 18142756045641772 (20 dec dimineața). Stories sărite. Fără preț.
