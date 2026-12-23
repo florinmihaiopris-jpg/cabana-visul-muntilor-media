@@ -159,3 +159,4 @@ Rezumat pentru orice sesiune nouă. Actualizat: 11 nov 2026.
 - 21 dec (rutina luni): GMB curte noaptea (ian–feb, aniversare/gașcă/team building, CALL) localPosts/5195315621294564012; IG foto șemineu (foto_semineu_4x5) 18129877231721990; FB foto plasa (post_plasa_4x5) _1854961956635492; FB story S4_imprejurimi 1252399863814428. IG story sărit. Fără preț.
 - 22 dec (rutina marți): reel nou reel_gasca_22dec.mp4 (ieșire cu gașca în ianuarie, zăpadă reală 10 dec, CTA DM GAȘCA, fără preț) IG reel 17991410064104191 + FB reel _1856156389849382. Stories sărite.
 - 23 dec (rutina miercuri, zi ușoară înainte de Crăciun): IG story reclama_zapada 18069056654802267; FB story story_11dec 2090120758471482. Fără postări în feed (reel-ul de ieri e încă proaspăt). Fără preț.
+- 23 dec: proprietarul confirmă că IG story din 20 dec (timeout) A APĂRUT. Concluzie: un timeout Windsor poate totuși publica → după timeout NU se repetă apelul niciodată (altfel dublăm).
