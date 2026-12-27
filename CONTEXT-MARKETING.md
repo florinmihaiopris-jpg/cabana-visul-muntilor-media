@@ -165,3 +165,4 @@ Rezumat pentru orice sesiune nouă. Actualizat: 11 nov 2026.
 - 24 dec (rutina joi): GMB felicitare șemineu localPosts/7082024481823959178 (ian–feb, CALL). IG/FB deja acoperite azi (stories + felicitare) → nimic în plus.
 - 25 dec (rutina Crăciun, zi minimă; apelul Windsor a durat ~23h, story publicat abia 26 dec): IG story reel_aniversare_15dec 18141030526657734. FB nimic (felicitarea din 24 dec e încă proaspătă).
 - 26 dec (rutina sâmbătă, ușoară): IG foto foișor/potecă (ianuarie, grătar, gașcă/aniversare/team building) 18115129223525488; FB foto curte noaptea (ian–feb) _1860973769367644. IG story deja azi (reel_aniversare, întârziat din 25 dec). Fără preț.
+- 27 dec (rutina duminică): reel nou reel_valentine_27dec.mp4 (Valentine's cu prietenii, 3–4 cupluri, zăpadă reală; 12–14 feb în ultimul cadru = postarea cu dată din 5) IG reel 18152094769572871 + FB reel _1862226002575754. Stories sărite (IG are încă reel_aniversare din 26). Fără preț.
